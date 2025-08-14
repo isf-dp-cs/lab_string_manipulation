@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "lab-python-basics"
+name = "lab-string-manipulation"
 version = "0.1.0"
 description = ""
 authors = ["britte <benzlinger@isf.edu.hk>"]

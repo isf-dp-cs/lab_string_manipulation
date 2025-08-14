@@ -1,5 +1,5 @@
-# lab_python_basics
-A series of exercises to provide an overview of Python Basics.
+# lab_string_manipulation
+A series of exercises to practice Python string manipulation and use of ANSI codes.
 
 
 
